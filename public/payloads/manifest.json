@@ -65,8 +65,15 @@
   "fusee": {
     "name": "Atmosphere Fusee",
     "repo": "Atmosphere-NX/Atmosphere",
-    "latest": "1.12.2",
+    "latest": "1.12.3",
     "versions": [
+      {
+        "version": "1.12.3",
+        "prerelease": false,
+        "file": "fusee_1.12.3.bin",
+        "date": "2026-12-11",
+        "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.3"
+      },
       {
         "version": "1.12.2",
         "prerelease": false,
@@ -129,16 +136,9 @@
         "file": "fusee_1.10.0.bin",
         "date": "2025-11-15",
         "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.10.0-prerelease"
-      },
-      {
-        "version": "1.9.5",
-        "prerelease": false,
-        "file": "fusee_1.9.5.bin",
-        "date": "2025-09-30",
-        "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.9.5"
       }
     ]
   },
-  "lastUpdated": "2026-11-12T05:36:48.322Z",
+  "lastUpdated": "2026-12-11T13:30:16.743Z",
   "maxVersionsToKeep": 10
 }
